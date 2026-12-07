@@ -48,8 +48,8 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
 .wordmark-paper{fill:var(--paper)}
 
 .profile-role{font-size:16px;line-height:1.5;color:var(--muted);margin:0}
-.profile-links{display:flex;align-items:center;gap:22px;margin-top:18px}
-.profile-links a{font-size:15px;line-height:1.4;font-weight:500;border-bottom:1px solid #b5b4a8;padding-bottom:3px}
+.profile-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;margin-top:18px}
+.profile-links a{font-size:15px;line-height:1.4;font-weight:500;border-bottom:1px solid #b5b4a8;padding-bottom:3px;white-space:nowrap}
 
 .content-section{position:relative;margin:0;scroll-margin-top:32px}
 h2{font-family:var(--serif);font-size:32px;line-height:1.12;letter-spacing:-.035em;font-weight:600;margin:0 0 17px;font-optical-sizing:none;font-variation-settings:"opsz" 12}
